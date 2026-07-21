@@ -69,6 +69,7 @@ Yüksək performans meyarları:
 ![Checkpoint 5_2 Result](checkpoint5_2.png)
 
 ##  Checkpoint 6
+![Checkpoint6 Result](checkpoint6.png)
 ## Istifadə olunan texnologiyalar
 - SQL(SQLite)
 - DB Browser for SQLite
